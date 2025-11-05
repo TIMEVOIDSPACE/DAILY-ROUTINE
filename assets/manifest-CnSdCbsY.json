@@ -1,0 +1,22 @@
+{
+  "short_name": "Focus Flow",
+  "name": "Focus Flow",
+  "description": "An advanced to-do and work schedule app with timers, target setting, and a dashboard to track your progress date-wise.",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#111827",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#1f2937"
+}
